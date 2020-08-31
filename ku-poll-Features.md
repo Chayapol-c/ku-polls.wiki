@@ -11,5 +11,5 @@
 2. Visitors can select a poll and submit a vote for a choice, and his vote is counted correctly.
 3. All navigation links work correctly.
 4. All unit tests pass.
-5. CSS styling work 
+5. CSS styling work.
 
