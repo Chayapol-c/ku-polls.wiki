@@ -4,6 +4,7 @@ These hyperlinks contain detail about ku-poll.
 
 * [Requirements](wiki/Requirements)
 * [Vision Statement](wiki/Vision%20Statement)
-* [Features](wiki/Iteration%201%20Plan)
+* [Iteration 1 Plan](wiki/Iteration%201%20Plan)
+
 
 
