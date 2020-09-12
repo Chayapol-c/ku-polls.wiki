@@ -1,18 +1,19 @@
 # Features for KU Polls
 
-### Goal
+## Goal
 
-### Feature
+## Feature
 1. Visitors can see a list of the available poll questions. Those are questions whose publication date has occurred.
 2. Visitors can select a poll question and see a list of choices.
 3. The poll question has a starting date (call publication date) that is the first date it is shown.
 4. Any visitors can submit a vote for a choice on a poll question.
 
-### Evaluation Criteria
+## Evaluation Criteria
 1. The polls' home page shows a list of available polls.
 2. Visitors can select a poll and submit a vote for a choice, and his vote is counted correctly.
 3. All navigation links work correctly.
 4. All unit tests pass.
 5. CSS styling work.
 
-### Retrospective
+## Retrospective
+to be added.
