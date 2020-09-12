@@ -6,6 +6,7 @@
 2. Visitors can select a poll question and see a list of choices.
 3. The poll question has a starting date (call publication date) that is the first date it is shown.
 4. Any visitors can submit a vote for a choice on a poll question.
+5. Visitors can see the result of voting when the poll question is still open.
 
 ## Evaluation Criteria
 1. The polls' home page shows a list of available polls.
