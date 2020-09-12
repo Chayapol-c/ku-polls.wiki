@@ -8,6 +8,9 @@
 4. Any visitors can submit a vote for a choice on a poll question.
 5. Visitors can see the result of voting when the poll question is still open.
 
+## Tasks
+All task is recorded on [Project Board for Iteration 1](../../projects/1).
+
 ## Evaluation Criteria
 1. The polls' home page shows a list of available polls.
 2. Visitors can select a poll and submit a vote for a choice, and his vote is counted correctly.
