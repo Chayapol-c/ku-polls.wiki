@@ -1,8 +1,8 @@
 # Features for KU Polls
 
-## Goal
+*Goal* a working web app that displays poll questions, allows a visitor to select a poll question and choose a response. The application correctly counts the number of "votes" for each response and displays a summary of them for a selected poll question.
 
-## Feature
+## Features
 1. Visitors can see a list of the available poll questions. Those are questions whose publication date has occurred.
 2. Visitors can select a poll question and see a list of choices.
 3. The poll question has a starting date (call publication date) that is the first date it is shown.
