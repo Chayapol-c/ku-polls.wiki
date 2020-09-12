@@ -1,6 +1,6 @@
-# Welcome to the ku-polls wiki!
+# Welcome to the Ku-polls wiki!
 
-These hyperlinks contain detail about ku-poll. 
+These hyperlinks contain detail about Ku-poll app. 
 
 * [Requirements](wiki/Requirements)
 * [Vision Statement](wiki/Vision%20Statement)
