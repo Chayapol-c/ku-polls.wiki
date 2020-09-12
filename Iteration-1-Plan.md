@@ -9,7 +9,7 @@
 5. Visitors can see the result of voting when the poll question is still open.
 
 ## Tasks
-All task is recorded on [Project Board for Iteration 1](projects/1).
+All task is recorded on [Project Board for Iteration 1](../projects/1).
 
 ## Evaluation Criteria
 1. The polls' home page shows a list of available polls.
