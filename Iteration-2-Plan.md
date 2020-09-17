@@ -2,11 +2,19 @@
 **Goal** improve the navigation and page layout and add an ending date for voting on a poll. Another objective is to externalize configuration data for security and portability.
 
 ## Features
+1. Visitors can go back to the index page
+2. 
 
 ## Tasks
 All task is recorded on [Project Board for Iteration 2](../projects/2).
 
 ## Evaluation Criteria
+1. The polls' home page shows a list of available polls.
+2. Visitors can select a poll and submit a vote for a choice, and his vote is counted correctly.
+3. All navigation links work correctly.
+4. All unit tests pass.
+5. CSS styling work.
+6.
 
 ## Retrospective
 to be added.
