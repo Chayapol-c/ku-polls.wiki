@@ -6,6 +6,8 @@
 2. Visitors can go to the poll's detail by vote button.
 3. Visitors can go to the poll's result by the result button.
 4. Visitors can't vote for closed polls.
+5. Visitors can navigate to closed polls. It'll redirect them to the index page.
+6. Visitors can now see every question.
 
 ## Tasks
 All task is recorded on [Project Board for Iteration 2](../projects/2).
